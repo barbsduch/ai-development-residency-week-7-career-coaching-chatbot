@@ -1,6 +1,6 @@
 # Week 7 Coding Challenge · Submission
 
-Barbara Duchnowska · AI Development Residency (Premium)
+Barbara · AI Development Residency (Premium)
 
 ## Links
 
