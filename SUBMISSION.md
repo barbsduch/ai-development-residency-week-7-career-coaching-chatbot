@@ -13,7 +13,9 @@ Barbara Duchnowska · AI Development Residency (Premium)
 - Database diagram from Supabase: [docs/supabase-schema.svg](docs/supabase-schema.svg) (all 50 tables and 63 links, read from the live Supabase database) (also [docs/database-diagram.md](docs/database-diagram.md), key links only)
 - Dataset files (the agent's brain): [dataset/](dataset/README.md)
 - AI evals: [evals/](evals/cases.json)
-- Other documents: _to add_
+- AI eval results (9 of 10 on the live site, then the failing one fixed): [evals/results.md](evals/results.md)
+- Build log, step by step: [docs/build-log.md](docs/build-log.md)
+- Technical decisions (ADRs): [docs/adr/](docs/adr/)
 
 ## What I Did
 
