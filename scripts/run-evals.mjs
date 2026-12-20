@@ -54,7 +54,11 @@ function check(expect, { reply, sources, steps }) {
 
 const out = ["# AI eval results", "", `Run: ${new Date().toISOString()} · App: ${base}`, ""];
 let passed = 0;
-for (const c of cases) {
+// Optional: EVAL_PAUSE_SECONDS=65 waits between questions, to stay under the free models'
+// limit of 20 requests a minute.
+const pause = Number(process.env.EVAL_PAUSE_SECONDS || 0) * 1000;
+for (const [n, c] of cases.entries()) {
+  if (pause && n > 0) await new Promise((r) => setTimeout(r, pause));
   const started = Date.now();
   let fails;
   let result = { reply: "", sources: [], steps: [] };
