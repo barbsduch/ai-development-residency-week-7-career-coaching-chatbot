@@ -292,3 +292,8 @@ Plain facts about each step, in order. Newest at the bottom.
 - **How it works** — OpenRouter accepts at most 3 models per request, so Pip sends the first 3; OpenRouter moves down that list by itself when a model is busy. If all 3 fail, Pip tries the 4th. Free models allow 20 requests a minute and 50 a day (1,000 a day after buying $10 of credits). One question uses about 2 to 7 requests. The app now sends its web address, so OpenRouter Logs show "Career Coach (O*NET)" instead of "Unknown".
 - **New words** — A rate limit is a cap on how many requests are allowed in a time window. A fallback is the next option used when the first one fails.
 - **Where it lives** — src/server/agent.ts. The `OPENROUTER_MODEL` setting can replace the list (names separated by commas).
+
+## Filters fix
+- **What:** two new rules for Pip. (1) Give the O*NET code for every career named, even in a list. (2) If the filter finds fewer than 3 careers that fit, search once more with one filter relaxed, and say which.
+- **Why:** on the live test, "creative careers, little preparation, $50,000+" found mostly building trades. Pip named only one career with a code, so the filters test failed.
+- **Check:** the filters test passed on the local app (29.4 s). Pip searched twice, the second time with one filter relaxed.
