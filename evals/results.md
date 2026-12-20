@@ -1,6 +1,8 @@
 # AI eval results: live site, free models (20 Dec 2026)
 
 **9 of 10 passed** on https://career-coaching-chatbot-six.vercel.app
+
+Update 20 Dec: the filters failure was fixed (PR #8: a code for every career, and one filter relaxed when few careers fit). The filters test then passed on the local app (29.4s).
 (models: gemma-4-31b-it, glm-5.3, nemotron-3.5-super-vl, gemma-4-26b-a4b-it, all `:free`)
 
 | Test | Result | Time | Run |
